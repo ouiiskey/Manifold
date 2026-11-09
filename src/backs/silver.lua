@@ -19,10 +19,10 @@ SMODS.Back {
                 local g = 0
                 local r = {{}, {}, {}}
                 for i = 1, 3 do
-                    for k, v in ipairs(G.P_JOKER_RARITY_POOLS[i]) do
-                        if not v.enhancement_gate and not v.yes_pool_flag and SMODS.add_to_pool(v) and not G.GAME.banned_keys[v.key] then
-                            if get_joker_win_sticker(v, true) < 8 then
-                                table.insert(r[i], v.key)
+                    for k, v in ipairs(get_current_pool("Joker", i * 0.4)) do
+                        if v ~= "UNAVAILABLE" then
+                            if get_joker_win_sticker(G.P_CENTERS[v], true) < 8 then
+                                table.insert(r[i], v)
                             else
                                 g = g + 1
                             end
