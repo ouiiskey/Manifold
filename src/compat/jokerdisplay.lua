@@ -616,6 +616,8 @@ JokerDisplay.Definitions.j_manifold_shannon = {
         card.joker_display_values.compat = compat
     end
 }
+-- Secret
+JokerDisplay.Definitions.j_manifold_blank = {}
 -- Vanilla
 JokerDisplay.Definitions.j_hanging_chad = {
     retrigger_function = function(playing_card, scoring_hand, held_in_hand, joker_card)
